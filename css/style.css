@@ -611,6 +611,55 @@ body.dark-mode .hero-blend-divider {
 .btn-block { display: flex; width: 100%; justify-content: center; padding: 12px; border-radius: 8px; font-weight: bold; border: none; cursor: pointer; }
 
 .testimonials { padding: 100px 0; }
+
+.review-card-photo-container {
+    margin-top: 15px;
+    width: 100%;
+    max-width: 180px; 
+    max-height: 120px; 
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+    cursor: zoom-in;
+}
+
+.review-card-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: var(--transition);
+}
+
+.review-card-photo:hover {
+    transform: scale(1.05); 
+}
+
+.reviews-wrapper { 
+    display: grid; 
+    grid-template-columns: 350px 1fr; 
+    gap: 40px; 
+    align-items: start; 
+}
+
+.reviews-list { 
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 20px; 
+    max-height: 750px; 
+    overflow-y: auto; 
+    padding-right: 8px; 
+}
+
+@media screen and (max-width: 768px) {
+    .reviews-wrapper { 
+        grid-template-columns: 1fr; 
+    }
+    .reviews-list { 
+        grid-template-columns: 1fr; 
+    }
+}
+
 .reviews-wrapper { display: grid; grid-template-columns: 1fr 1.6fr; gap: 40px; align-items: start; }
 .reviews-sidebar { display: flex; flex-direction: column; gap: 25px; }
 .rating-summary-card { background: var(--card-gradient); border: 1px solid var(--border-color); border-radius: var(--border-radius); padding: 30px; text-align: center; box-shadow: var(--shadow); }
@@ -658,7 +707,6 @@ body.dark-mode .hero-blend-divider {
 .review-card-comment { font-size: 15px; line-height: 1.7; white-space: pre-line; }
 .review-card-date { position: absolute; bottom: 15px; right: 20px; font-size: 11px; color: var(--text-muted); }
 
-/* Gallery Section */
 .gallery-section { background-color: var(--surface-color); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
 .gallery-filter-buttons { display: flex; justify-content: center; gap: 10px; margin-bottom: 35px; flex-wrap: wrap; }
 .g-filter-btn { background: none; border: none; font-family: var(--font-heading); color: var(--text-muted); font-weight: 600; font-size: 0.95rem; padding: 8px 20px; border-radius: 50px; cursor: pointer; transition: all var(--transition-speed) ease; border: 1px solid transparent; }
@@ -674,7 +722,6 @@ body.dark-mode .hero-blend-divider {
 .gallery-info p { font-size: 0.85rem; opacity: 0.9; margin-bottom: 15px; }
 .gallery-zoom-icon { font-size: 1.8rem; color: var(--secondary-color); }
 
-/* FAQ Accordion Section */
 .faq-section .faq-accordion { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px; }
 .faq-section .faq-item { background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 8px; overflow: hidden; transition: all var(--transition-speed) ease; }
 .faq-section .faq-question { 
@@ -701,7 +748,6 @@ body.dark-mode .hero-blend-divider {
 .faq-section .faq-answer { max-height: 0; overflow: hidden; transition: max-height var(--transition-speed) ease-out; padding: 0 25px; text-align: center !important; }
 .faq-section .faq-answer p { padding-bottom: 20px; color: var(--text-muted); font-size: 0.95rem; }
 
-/* Contact Section */
 .contact { padding: 100px 0; }
 .contact-wrapper { max-width: 600px; margin: 0 auto; background: var(--card-gradient); padding: 45px; border-radius: var(--border-radius); border: 1px solid var(--border-color); box-shadow: var(--shadow); }
 .contact-form .form-group { margin-bottom: 20px; display: flex; flex-direction: column; }
@@ -714,7 +760,6 @@ body.dark-mode .hero-blend-divider {
 .form-control.input-error { border-color: #ef4444; background-color: rgba(239, 68, 68, 0.03); }
 .form-control.input-success { border-color: var(--accent); background-color: rgba(16, 185, 129, 0.03); }
 
-/* Footer Section */
 .footer { background-color: #0b110e; color: #9ca3af; padding: 80px 0 40px 0; font-size: 14px; border-top: 1px solid rgba(16, 185, 129, 0.1); position: relative; overflow: hidden; }
 .footer-newsletter { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(16, 185, 129, 0.2); padding: 35px 40px; border-radius: var(--border-radius); display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 30px; margin-bottom: 60px; }
 .newsletter-text h3 { font-family: var(--font-heading); color: #ffffff; font-size: 24px; margin-bottom: 8px; }
@@ -739,7 +784,6 @@ body.dark-mode .hero-blend-divider {
 .nature-quote { font-style: italic; border-left: 3px solid var(--accent); padding-left: 15px; color: #9ca3af; }
 .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.05); padding-top: 30px; text-align: center; font-size: 12px; color: #52615a; }
 
-/* Animations & Structural Utilities */
 .success-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); backdrop-filter: blur(5px); z-index: 3000; align-items: center; justify-content: center; }
 .success-card { background-color: var(--card-bg); border: 1px solid var(--border-color); padding: 40px; border-radius: 16px; box-shadow: var(--shadow-lg); max-width: 450px; width: 90%; text-align: center; animation: scaleUp 0.3s ease; }
 .success-icon-box { font-size: 4rem; color: var(--accent); margin-bottom: 20px; }
@@ -755,7 +799,6 @@ body.dark-mode .hero-blend-divider {
 @keyframes scaleUp { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 
-/* Media Queries (Responsive Grid System) */
 @media screen and (max-width: 1024px) {
     .reviews-wrapper { grid-template-columns: 1fr; gap: 30px; }
 }
@@ -769,7 +812,7 @@ body.dark-mode .hero-blend-divider {
     .hero-content p { font-size: 15px; }
     .features-section .features-grid, .services-section .products-grid, .gallery-section .gallery-grid, .footer-grid, .calc-body, .form-row { grid-template-columns: 1fr; gap: 30px; }
     
-    /* MODIFIKASI TERBARU: Menghapus paksaan !important bawaan di mobile agar logika filter JS berjalan lancar */
+
     .services-section .products-grid .product-card { display: flex; }
     
     .menu-toggle { display: flex; z-index: 1001; }
